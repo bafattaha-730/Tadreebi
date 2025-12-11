@@ -1,16 +1,43 @@
-# tadreebi_app
+# Tadreebi – Internship Matching Prototype
 
-A new Flutter project.
+Tadreebi is a Flutter-based prototype for a smart internship platform that allows students to browse internship opportunities, receive personalized recommendations, and track their application status. The system also provides dashboards for companies and university administrators to manage postings and monitor student progress.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Tech Stack
 
-A few resources to get you started if this is your first Flutter project:
+- **Framework:** Flutter 3.x (Web)  
+- **Language:** Dart  
+- **UI:** Custom dashboards for students, companies, and university admins  
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
+## How to Run (Development)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Install Flutter and set it up on Windows.
+
+2. Clone this repository:
+   ```
+   git clone https://github.com/bafattaha-730/Tadreebi.git
+   cd Tadreebi
+   ```
+
+3. Install dependencies:
+   ```
+   flutter pub get
+   ```
+
+4. Start the project on Chrome:
+   ```
+   flutter run -d chrome
+   ```
+
+---
+
+## Notes
+
+This version is a **prototype** focused on:
+- Dashboard design  
+- Screen navigation  
+- Basic UI functionality  
+
+Backend development, API integration, and machine learning recommendation features will be implemented in **Senior Project 2**.
